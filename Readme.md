@@ -1,6 +1,8 @@
 # Fix Windows Update error 0x800736B3 without reinstalling Windows
 
-Dec 25, 2026 · @Erna
+Dec 25, 2026 · 
+
+Diagnosis, script and guide developed together with Claude (Anthropic).
 
 ## Summary
 
